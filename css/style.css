@@ -45,6 +45,16 @@ svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width:
 /* ---------- 3D 場景（填滿整個視窗） ---------- */
 #cesium { position: fixed; inset: 0; }
 #cesium .cesium-widget-credits { display: none !important; } /* 版權改顯示在自訂區塊 */
+/* 景點名稱標籤：HTML 疊在 3D 畫布上（位置由 markers.js 每次重繪時更新） */
+.pin-labels { position: absolute; inset: 0; z-index: 1; overflow: hidden; pointer-events: none; }
+.pin-label {
+  position: absolute; left: 0; top: 0; transform-origin: 50% 0; will-change: transform;
+  padding: 3px 7px; border-radius: 5px; white-space: nowrap; cursor: pointer; pointer-events: auto; user-select: none;
+  font: 600 15px/1.3 "Noto Sans TC", "Noto Sans JP", "Microsoft JhengHei", "PingFang TC", sans-serif;
+  color: #fff; background: rgba(15, 23, 32, 0.62);
+  text-shadow: 0 0 3px #0b1118, 0 1px 2px #0b1118;
+  -webkit-tap-highlight-color: transparent;
+}
 .credits {
   position: fixed; right: calc(8px + var(--safe-r)); bottom: calc(4px + var(--safe-b));
   max-width: min(60vw, 720px); z-index: 5;

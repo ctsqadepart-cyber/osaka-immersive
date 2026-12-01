@@ -1,6 +1,6 @@
 /**
  * markers.js — 景點標記
- * 在 3D 地圖上為每個景點放置圖釘（依類別顯示不同圖示）、名稱標籤與光柱，
+ * 在 3D 地圖上為每個景點放置圖釘（依類別顯示不同圖示）、名稱標籤（HTML 疊加，手機上也清晰）與光柱，
  * 點擊標記即通知主程式進入該景點的沉浸模式。
  */
 import { L } from './i18n.js';
@@ -84,6 +84,12 @@ export function createMarkers(viewer, places) {
   const near = (a, b) => Math.hypot((a.coords[0] - b.coords[0]) * 90, (a.coords[1] - b.coords[1]) * 111) < 4; // 約 4 km
   const labelFar = new Map(places.map((p, i) => [p.id, places.slice(0, i).some((q) => near(p, q)) ? 18000 : 140000]));
 
+  // 名稱標籤改用 HTML 疊在地圖上：Cesium 的 label 是畫在 WebGL 畫布裡，
+  // 手機為了省電會降低畫布解析度，文字被放大後就變得模糊；HTML 文字在任何解析度下都清晰。
+  const labelLayer = document.createElement('div');
+  labelLayer.className = 'pin-labels';
+  viewer.container.appendChild(labelLayer);
+
   for (const place of places) {
     const [lon, lat] = place.coords;
     const base = place.elevation ?? 0;
@@ -109,24 +115,15 @@ export function createMarkers(viewer, places) {
         disableDepthTestDistance: Number.POSITIVE_INFINITY, // 不被山擋住
         scaleByDistance: new Cesium.NearFarScalar(2000, 1.15, 150000, 0.5), // 遠看時縮小，市區景點密集也不會擠成一團
       },
-      label: {
-        text: L(place.name),
-        font: '600 15px "Noto Sans TC","Noto Sans JP","Microsoft JhengHei",sans-serif',
-        fillColor: Cesium.Color.WHITE,
-        outlineColor: Cesium.Color.fromCssColorString('#0b1118'),
-        outlineWidth: 4,
-        style: Cesium.LabelStyle.FILL_AND_OUTLINE,
-        verticalOrigin: Cesium.VerticalOrigin.TOP,
-        pixelOffset: new Cesium.Cartesian2(0, 6),
-        disableDepthTestDistance: Number.POSITIVE_INFINITY,
-        scaleByDistance: new Cesium.NearFarScalar(2000, 1.0, 250000, 0.75),
-        distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, labelFar.get(place.id)),
-        showBackground: true,
-        backgroundColor: Cesium.Color.fromCssColorString('#0f1720').withAlpha(0.55),
-        backgroundPadding: new Cesium.Cartesian2(6, 3),
-      },
     });
-    entities.set(place.id, { pin, beam, place });
+    // 名稱標籤（HTML，見下方 placeLabels）
+    const label = document.createElement('div');
+    label.className = 'pin-label';
+    label.textContent = L(place.name);
+    label.style.display = 'none';
+    label.addEventListener('click', () => bus.emit('select-place', { id: place.id, source: 'map' }));
+    labelLayer.appendChild(label);
+    entities.set(place.id, { pin, beam, place, label, far: labelFar.get(place.id), labelShown: false });
   }
 
   // ---------- 點擊與滑鼠游標 ----------
@@ -143,6 +140,34 @@ export function createMarkers(viewer, places) {
   handler.setInputAction((e) => {
     viewer.scene.canvas.style.cursor = pickPlace(e.endPosition) ? 'pointer' : '';
   }, Cesium.ScreenSpaceEventType.MOUSE_MOVE);
+
+  // ---------- 每次畫面重繪後，把 HTML 標籤移到圖釘下方 ----------
+  const scratch = new Cesium.Cartesian2();
+  // 遠看時縮小（2 km 內 1.0 倍，250 km 外 0.75 倍），與原本 Cesium 標籤的 scaleByDistance 相同
+  const labelScale = (d) => 1 - 0.25 * Cesium.Math.clamp((d - 2000) / 248000, 0, 1);
+  function placeLabels() {
+    const scene = viewer.scene;
+    const camPos = scene.camera.positionWC;
+    const occluder = new Cesium.EllipsoidalOccluder(scene.globe.ellipsoid, camPos);
+    const now = viewer.clock.currentTime;
+    for (const e of entities.values()) {
+      const pos = e.pin.show ? e.pin.position.getValue(now) : null;
+      let ok = false;
+      if (pos) {
+        const d = Cesium.Cartesian3.distance(camPos, pos);
+        // 太遠、或在地球背面時不顯示
+        if (d <= e.far && occluder.isPointVisible(pos)) {
+          const w = Cesium.SceneTransforms.worldToWindowCoordinates(scene, pos, scratch);
+          if (w && Number.isFinite(w.x) && Number.isFinite(w.y)) {
+            ok = true;
+            e.label.style.transform = `translate(${w.x.toFixed(1)}px, ${(w.y + 6).toFixed(1)}px) translateX(-50%) scale(${labelScale(d).toFixed(3)})`;
+          }
+        }
+      }
+      if (e.labelShown !== ok) { e.label.style.display = ok ? '' : 'none'; e.labelShown = ok; }
+    }
+  }
+  viewer.scene.postRender.addEventListener(placeLabels);
 
   function redrawPins() {
     for (const [id, { pin, beam, place }] of entities) {
@@ -161,7 +186,7 @@ export function createMarkers(viewer, places) {
   return {
     /** 語言切換後更新標籤文字 */
     refreshLabels() {
-      for (const { pin, place } of entities.values()) pin.label.text = L(place.name);
+      for (const { label, place } of entities.values()) label.textContent = L(place.name);
       viewer.scene.requestRender();
     },
     /** 夜景模式：圖釘發光、光柱加強 */

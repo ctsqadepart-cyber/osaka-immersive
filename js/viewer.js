@@ -43,7 +43,9 @@ export function createViewer(container, config) {
   const globe = scene.globe;
 
   // ---------- 畫質與效能 ----------
-  viewer.resolutionScale = lowPower() ? Math.min(1, 1.5 / (window.devicePixelRatio || 1) + 0.25) : Math.min(window.devicePixelRatio || 1, 1.5);
+  // 手機至少以 1 倍 CSS 像素繪製（過去的 0.75 倍會讓圖釘與地圖明顯模糊）；高解析度螢幕最多 1.25 倍以兼顧效能
+  const dpr = window.devicePixelRatio || 1;
+  viewer.resolutionScale = lowPower() ? Math.min(dpr, 1.25) : Math.min(dpr, 1.5);
   globe.maximumScreenSpaceError = lowPower() ? 3 : 1.6;   // 數字越大越省效能、越模糊
   globe.tileCacheSize = lowPower() ? 120 : 300;
   globe.preloadSiblings = !lowPower();
