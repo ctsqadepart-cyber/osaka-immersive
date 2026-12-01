@@ -1,0 +1,1179 @@
+{
+ "regions": [
+  {
+   "id": "kita",
+   "name": {
+    "zh-TW": "大阪城・北區",
+    "ja": "大阪城・キタ",
+    "en": "Osaka Castle & Kita"
+   }
+  },
+  {
+   "id": "minami",
+   "name": {
+    "zh-TW": "南區・天王寺",
+    "ja": "ミナミ・天王寺",
+    "en": "Minami & Tennōji"
+   }
+  },
+  {
+   "id": "bay",
+   "name": {
+    "zh-TW": "灣岸・住吉・堺",
+    "ja": "ベイエリア・住吉・堺",
+    "en": "Bay, Sumiyoshi & Sakai"
+   }
+  },
+  {
+   "id": "outer",
+   "name": {
+    "zh-TW": "大阪府各地",
+    "ja": "大阪府各地",
+    "en": "Around Osaka Prefecture"
+   }
+  }
+ ],
+ "places": [
+  {
+   "id": "osaka-castle",
+   "region": "kita",
+   "category": "palace",
+   "coords": [
+    135.5262,
+    34.68731
+   ],
+   "elevation": 32.4,
+   "camera": {
+    "heading": 200,
+    "pitch": -30,
+    "range": 1100
+   },
+   "name": {
+    "zh-TW": "大阪城",
+    "ja": "大阪城",
+    "en": "Osaka Castle"
+   },
+   "summary": {
+    "zh-TW": "豐臣秀吉建造的天下名城，金碧輝煌的天守閣矗立在巨大石垣與護城河之上，是大阪的象徵。",
+    "ja": "豊臣秀吉が築いた天下の名城。巨大な石垣と堀の上に金色に輝く天守閣がそびえる、大阪のシンボルです。",
+    "en": "Toyotomi Hideyoshi's great castle — a gleaming keep rising above massive stone walls and moats, the symbol of Osaka."
+   },
+   "history": {
+    "zh-TW": "1583 年豐臣秀吉在石山本願寺舊址開始築城，作為統一天下的據點。1615 年大坂夏之陣豐臣家滅亡，城池燒毀；之後德川幕府以更大規模重建，現存的巨大石垣多為德川時代所築，其中「蛸石」據說是城內最大的石塊。現在的天守閣是 1931 年由市民捐款以鋼筋混凝土重建，外觀參考豐臣時代的天守。",
+    "ja": "1583年、豊臣秀吉が石山本願寺の跡地に築城を始め、天下統一の拠点としました。1615年の大坂夏の陣で豊臣家は滅び、城も焼失。その後、徳川幕府がより大規模に再築し、現存する巨大な石垣の多くは徳川時代のものです。城内最大の石とされる「蛸石」も見どころ。現在の天守閣は1931年に市民の寄付で鉄筋コンクリート造により復興されたもので、豊臣時代の天守を参考にしています。",
+    "en": "Toyotomi Hideyoshi began the castle in 1583 on the site of the Ishiyama Hongan-ji temple, as the base for unifying Japan. The Toyotomi fell in the Summer Siege of Osaka in 1615 and the castle burned; the Tokugawa shogunate rebuilt it on an even larger scale, and most of the huge stone walls you see today date from their work, including the 'Octopus Stone', said to be the largest in the castle. The present keep was rebuilt in reinforced concrete in 1931 with citizens' donations, modelled on Hideyoshi's original."
+   },
+   "tips": {
+    "zh-TW": "天守閣內是歷史博物館，頂樓可俯瞰市區；西之丸庭園是春季賞櫻名所。",
+    "ja": "天守閣の内部は歴史博物館で、最上階から市街を一望できます。西の丸庭園は桜の名所です。",
+    "en": "The keep houses a history museum with a city view from the top floor. Nishinomaru Garden is a cherry-blossom favourite."
+   },
+   "photos": [
+    {
+     "file": "Osaka Tower, Osaka, Japan - panoramio.jpg",
+     "author": "Jim Gateley",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Osaka Castle (5239980470).jpg",
+     "author": "KimonBerlin",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Sengan-Yagura Turret and Otemon Gate (5239981198).jpg",
+     "author": "KimonBerlin",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Osaka Castle (5239982122).jpg",
+     "author": "KimonBerlin",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Osaka Castle 02bs3200.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "panorama": {
+    "file": "Osaka castle , 大阪城 - panoramio (50).jpg",
+    "author": "z tanuki",
+    "license": "CC BY 3.0",
+    "width": 5641,
+    "height": 1601
+   },
+   "wiki": {
+    "ja": "大坂城",
+    "en": "Osaka Castle",
+    "zh": "大坂城"
+   },
+   "buildings": "osakajo"
+  },
+  {
+   "id": "nakanoshima",
+   "region": "kita",
+   "category": "landmark",
+   "coords": [
+    135.504,
+    34.69353
+   ],
+   "elevation": 3.9,
+   "camera": {
+    "heading": 240,
+    "pitch": -32,
+    "range": 900
+   },
+   "name": {
+    "zh-TW": "中之島與中央公會堂",
+    "ja": "中之島と中央公会堂",
+    "en": "Nakanoshima & Central Public Hall"
+   },
+   "summary": {
+    "zh-TW": "夾在堂島川與土佐堀川之間的沙洲，紅磚造的中央公會堂與圖書館訴說著「水都大阪」的繁華。",
+    "ja": "堂島川と土佐堀川に挟まれた中洲。赤レンガの中央公会堂や図書館が「水都大阪」の繁栄を伝えます。",
+    "en": "A river island between the Dōjima and Tosabori rivers, where the red-brick Central Public Hall recalls the heyday of the 'Water City'."
+   },
+   "history": {
+    "zh-TW": "江戶時代，各藩在中之島一帶設立「藏屋敷」，集中全國的米與物產，讓大阪被稱為「天下的廚房」。大阪市中央公會堂由股票經紀人岩本榮之助捐款興建，1918 年完工，新文藝復興風格的紅磚建築被指定為國家重要文化財。旁邊的中之島圖書館則建於 1904 年。",
+    "ja": "江戸時代、諸藩はこの一帯に蔵屋敷を置き、全国の米や物産が集まったことから大阪は「天下の台所」と呼ばれました。大阪市中央公会堂は株式仲買人・岩本栄之助の寄付により1918年に完成したネオ・ルネサンス様式の赤レンガ建築で、国の重要文化財です。隣の中之島図書館は1904年の建築です。",
+    "en": "In the Edo period, feudal domains built warehouses here to store rice and goods from all over Japan, earning Osaka the nickname 'the nation's kitchen'. The Central Public Hall, funded by the stockbroker Iwamoto Einosuke and completed in 1918, is a neo-Renaissance red-brick building designated an Important Cultural Property. The neighbouring Nakanoshima Library dates from 1904."
+   },
+   "tips": {
+    "zh-TW": "東端的中之島公園玫瑰園 5 月最美；冬季的「大阪光之饗宴」會點亮公會堂。",
+    "ja": "東端の中之島公園バラ園は5月が見頃。冬の「大阪・光の饗宴」では公会堂がライトアップされます。",
+    "en": "The rose garden in Nakanoshima Park peaks in May; the Hall is illuminated during the winter 'Festival of the Lights'."
+   },
+   "photos": [
+    {
+     "file": "Osaka Nakanoshima Public Hall.jpg",
+     "author": "Sakai Yayoi",
+     "license": "CC0"
+    },
+    {
+     "file": "Nakanoshima, Osaka City Central Public Hall -1 (September 2009) - panoramio.jpg",
+     "author": "ttshr1970",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "中之島公会堂(Nakanoshima Kokaido) - panoramio.jpg",
+     "author": "yukisuke",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Nakanoshima, Suishobashi Bridge -1 (September 2009) - panoramio.jpg",
+     "author": "ttshr1970",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "大阪市中央公会堂",
+    "en": "Osaka City Central Public Hall",
+    "zh": "大阪市中央公會堂"
+   },
+   "buildings": "nakanoshima"
+  },
+  {
+   "id": "tenmangu",
+   "region": "kita",
+   "category": "shrine",
+   "coords": [
+    135.51262,
+    34.69603
+   ],
+   "elevation": 3.6,
+   "camera": {
+    "heading": 160,
+    "pitch": -34,
+    "range": 600
+   },
+   "name": {
+    "zh-TW": "大阪天滿宮與天神橋筋",
+    "ja": "大阪天満宮と天神橋筋",
+    "en": "Osaka Tenmangū & Tenjinbashi-suji"
+   },
+   "summary": {
+    "zh-TW": "供奉學問之神菅原道真的神社，日本三大祭之一「天神祭」的舞台，旁邊是日本最長的商店街。",
+    "ja": "学問の神・菅原道真公を祀る神社。日本三大祭の一つ「天神祭」の舞台で、すぐそばには日本一長い商店街があります。",
+    "en": "A shrine to Sugawara no Michizane, god of learning, home of the Tenjin Festival — one of Japan's three great festivals — beside Japan's longest shopping street."
+   },
+   "history": {
+    "zh-TW": "大阪天滿宮創建於 949 年，供奉平安時代的學者菅原道真，被大阪人親切地稱為「天神さん」。每年 7 月 24、25 日的天神祭已有千年以上歷史，夜晚上百艘船在大川上巡行並施放煙火，與祇園祭、神田祭並稱日本三大祭。門前的天神橋筋商店街長約 2.6 公里，是日本最長的商店街。",
+    "ja": "大阪天満宮は949年の創建で、平安時代の学者・菅原道真公を祀り、「天満の天神さん」と親しまれています。7月24・25日の天神祭は千年以上の歴史を持ち、夜には大川に100隻を超える船が行き交う船渡御と奉納花火が行われ、祇園祭・神田祭と並ぶ日本三大祭の一つです。門前の天神橋筋商店街は約2.6キロ、日本一長い商店街です。",
+    "en": "Founded in 949, the shrine honours the Heian-period scholar Sugawara no Michizane and is affectionately called 'Tenjin-san'. The Tenjin Festival on 24–25 July, over a thousand years old, features a night procession of more than a hundred boats on the Ōkawa river with fireworks; it ranks with the Gion and Kanda festivals as one of Japan's three great festivals. The Tenjinbashi-suji shopping arcade outside, about 2.6 km long, is the longest in Japan."
+   },
+   "tips": {
+    "zh-TW": "考季時許多學生前來祈求合格；初春的梅花也很有名。",
+    "ja": "受験シーズンには合格祈願の参拝者でにぎわいます。早春の梅も見事です。",
+    "en": "Students flock here before exams to pray for success; the plum blossoms in early spring are lovely."
+   },
+   "photos": [
+    {
+     "file": "Osaka Tenmangu01n3390.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Ôsaka-ten'man-gû Shintô Shrine - Entrance.jpg",
+     "author": "Yanajin33",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Ôsaka - Tenjin-bashi-suji Shôten-gai.jpg",
+     "author": "Yanajin33",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Ôsaka-ten'man-gû Shintô Shrine - Haiden Sanctuary.jpg",
+     "author": "Yanajin33",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "大阪天満宮",
+    "en": "Osaka Tenmangū",
+    "zh": "大阪天滿宮"
+   },
+   "buildings": "nakanoshima"
+  },
+  {
+   "id": "umeda-sky",
+   "region": "kita",
+   "category": "landmark",
+   "coords": [
+    135.48972,
+    34.70528
+   ],
+   "elevation": 0.3,
+   "camera": {
+    "heading": 140,
+    "pitch": -22,
+    "range": 1100
+   },
+   "name": {
+    "zh-TW": "梅田藍天大廈（空中庭園）",
+    "ja": "梅田スカイビル（空中庭園）",
+    "en": "Umeda Sky Building (Floating Garden)"
+   },
+   "summary": {
+    "zh-TW": "兩棟高樓在頂端以環狀的「空中庭園展望台」相連，可在露天迴廊 360 度眺望大阪夜景。",
+    "ja": "2棟の超高層ビルを最上部の「空中庭園展望台」がつなぐ建物。屋外回廊から360度の夜景を楽しめます。",
+    "en": "Twin towers joined at the top by the ring-shaped Floating Garden Observatory, with an open-air deck for 360° night views."
+   },
+   "history": {
+    "zh-TW": "梅田藍天大廈於 1993 年完工，高約 173 公尺，由建築師原廣司設計。連接兩棟大樓的頂部構造是先在地面組裝，再以鋼索整體吊升到高空，這種「升降工法」在當時相當罕見。大廈曾被英國媒體選為代表全球的建築之一，吸引許多海外旅客。",
+    "ja": "梅田スカイビルは1993年に完成した高さ約173メートルの建物で、建築家・原広司の設計です。2棟をつなぐ頂部は地上で組み立ててからワイヤーで一気に吊り上げる「リフトアップ工法」で建設されました。英国の新聞で世界を代表する建築の一つに選ばれたこともあり、海外からの旅行者にも人気です。",
+    "en": "Completed in 1993 and about 173 m tall, the building was designed by the architect Hara Hiroshi. The rooftop structure linking the two towers was assembled on the ground and then hoisted into place by cables in one piece — a 'lift-up' method rare at the time. A British newspaper once named it among the world's iconic buildings, and it is popular with overseas visitors."
+   },
+   "tips": {
+    "zh-TW": "日落前後上去可同時看到夕陽與夜景；地下樓層有重現昭和街景的美食街。",
+    "ja": "日没前後に訪れると夕景と夜景を一度に楽しめます。地下には昭和の街並みを再現した食堂街があります。",
+    "en": "Go around sunset to see both dusk and night views. The basement has a food street recreating a Shōwa-era town."
+   },
+   "photos": [
+    {
+     "file": "2018 Umeda Sky Building.jpg",
+     "author": "Kakidai",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "20100715 Osaka Umeda Sky Building escalator 1855.jpg",
+     "author": "Jakub Hałun",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Osaka night view - 大阪しっぽりナイト m-8 - panoramio.jpg",
+     "author": "masturb-8",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "梅田スカイビル - panoramio (5).jpg",
+     "author": "kanesue",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "panorama": {
+    "file": "Umeda Sky Building - panoramic view.jpg",
+    "author": "Laitr Keiows",
+    "license": "CC BY-SA 3.0",
+    "width": 9739,
+    "height": 3652
+   },
+   "wiki": {
+    "ja": "梅田スカイビル",
+    "en": "Umeda Sky Building",
+    "zh": "梅田藍天大廈"
+   },
+   "buildings": "umeda"
+  },
+  {
+   "id": "dotonbori",
+   "region": "minami",
+   "category": "townscape",
+   "coords": [
+    135.5013,
+    34.6687
+   ],
+   "elevation": 3.5,
+   "camera": {
+    "heading": 80,
+    "pitch": -30,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "道頓堀",
+    "ja": "道頓堀",
+    "en": "Dōtonbori"
+   },
+   "summary": {
+    "zh-TW": "運河沿岸霓虹招牌林立，固力果跑跑人、巨大螃蟹看板與「吃到倒」文化，是大阪最熱鬧的鬧區。",
+    "ja": "運河沿いにネオン看板が並ぶ大阪一の繁華街。グリコサインや巨大なカニの看板、「食い倒れ」の文化で知られます。",
+    "en": "Osaka's liveliest strip, with neon signs along the canal, the famous running-man sign and the city's 'eat till you drop' food culture."
+   },
+   "history": {
+    "zh-TW": "道頓堀運河由安井道頓於 1612 年開始開鑿，他在大坂夏之陣中戰死後，由親族在 1615 年完成，運河因此以他命名。江戶時代這裡聚集了多座歌舞伎與人形淨琉璃劇場，成為娛樂中心。戎橋旁的固力果跑跑人看板自 1935 年起就是大阪的地標。",
+    "ja": "道頓堀川は1612年に安井道頓が開削を始め、道頓が大坂夏の陣で戦死した後、1615年に一族によって完成し、その名が付けられました。江戸時代には歌舞伎や人形浄瑠璃の芝居小屋が集まる娯楽の中心地となりました。戎橋のグリコサインは1935年から続く大阪のランドマークです。",
+    "en": "Yasui Dōton began digging the canal in 1612; after he died in the Summer Siege of Osaka, his relatives completed it in 1615 and named it after him. In the Edo period it became an entertainment centre packed with kabuki and puppet theatres. The running-man sign by Ebisu Bridge has been an Osaka landmark since 1935."
+   },
+   "tips": {
+    "zh-TW": "章魚燒、大阪燒必吃；附近的法善寺橫丁石板小巷裡有長滿青苔的「水掛不動」。",
+    "ja": "たこ焼き、お好み焼きは必食。近くの法善寺横丁の石畳には苔むした「水掛不動」があります。",
+    "en": "Try takoyaki and okonomiyaki. In nearby Hōzen-ji Yokochō, a moss-covered Fudō statue awaits a splash of water."
+   },
+   "photos": [
+    {
+     "file": "Scenery of Dôtonbori-gawa River2 - 2014.jpg",
+     "author": "Yanajin33",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Dotomborigawa River from Ebisubashi Bridge (east) at night.JPG",
+     "author": "そらみみ (Soramimi)",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Osaka 2018 (30663851367).jpg",
+     "author": "Michael Ocampo from United States",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "Ebisu-bashi Bridge - 2014.jpg",
+     "author": "Yanajin33",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "道頓堀",
+    "en": "Dōtonbori",
+    "zh": "道頓堀"
+   },
+   "buildings": "namba"
+  },
+  {
+   "id": "kuromon",
+   "region": "minami",
+   "category": "food",
+   "coords": [
+    135.50698,
+    34.66533
+   ],
+   "elevation": 3.6,
+   "camera": {
+    "heading": 20,
+    "pitch": -36,
+    "range": 500
+   },
+   "name": {
+    "zh-TW": "黑門市場",
+    "ja": "黒門市場",
+    "en": "Kuromon Market"
+   },
+   "summary": {
+    "zh-TW": "約 580 公尺長的拱廊市場，海鮮、和牛與水果攤林立，被稱為「大阪的廚房」。",
+    "ja": "約580メートルのアーケードに鮮魚、和牛、果物の店が並ぶ「大阪の台所」です。",
+    "en": "A covered market about 580 m long, packed with seafood, wagyu and fruit stalls — 'Osaka's kitchen'."
+   },
+   "history": {
+    "zh-TW": "黑門市場的起源可追溯到江戶時代後期，當時魚商聚集在附近圓明寺的門前做生意。因為圓明寺的山門是黑色的，市場在明治時代後逐漸被稱為「黑門市場」。長久以來這裡供應大阪料亭與家庭的食材，現在也是旅客品嚐現烤海鮮的人氣景點。",
+    "ja": "黒門市場の起源は江戸時代後期、近くにあった圓明寺の門前に魚商人が集まって商いを始めたことにさかのぼります。圓明寺の山門が黒塗りだったことから、明治以降「黒門市場」と呼ばれるようになりました。古くから料亭や家庭の台所を支え、今では焼きたての海鮮を味わえる観光名所でもあります。",
+    "en": "The market dates back to the late Edo period, when fishmongers gathered at the gate of the nearby Enmyō-ji temple. Because the temple's gate was painted black, the market came to be called Kuromon ('black gate') from the Meiji era. It has long supplied Osaka's restaurants and households, and today visitors come to eat freshly grilled seafood."
+   },
+   "tips": {
+    "zh-TW": "早上到中午最熱鬧，許多店家傍晚就打烊；邊走邊吃時請在店家指定區域享用。",
+    "ja": "朝から昼過ぎが最もにぎわい、夕方には閉まる店も多いです。食べ歩きは店舗の指定スペースで。",
+    "en": "Busiest from morning to early afternoon; many stalls close by evening. Please eat in the areas the shops provide."
+   },
+   "photos": [
+    {
+     "file": "Kuromon Market - panoramio.jpg",
+     "author": "DVMG",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Kuromon Market - panoramio (1).jpg",
+     "author": "DVMG",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Kuromon Market - panoramio (2).jpg",
+     "author": "DVMG",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "蒸しがき 焼がき Japan Rescue Association 募金箱 ボクたちを見捨てないで下さい (13781540434).jpg",
+     "author": "思弦 張",
+     "license": "CC BY 2.0"
+    }
+   ],
+   "wiki": {
+    "ja": "黒門市場"
+   },
+   "buildings": "namba"
+  },
+  {
+   "id": "shinsekai",
+   "region": "minami",
+   "category": "landmark",
+   "coords": [
+    135.50611,
+    34.65222
+   ],
+   "elevation": 3.4,
+   "camera": {
+    "heading": 10,
+    "pitch": -28,
+    "range": 700
+   },
+   "name": {
+    "zh-TW": "新世界・通天閣",
+    "ja": "新世界・通天閣",
+    "en": "Shinsekai & Tsūtenkaku"
+   },
+   "summary": {
+    "zh-TW": "充滿昭和懷舊氣息的下町，通天閣塔下串炸店林立，還能摸摸幸運之神「比利肯」的腳底。",
+    "ja": "昭和レトロな下町・新世界。通天閣の足元には串カツ店が並び、幸運の神様「ビリケンさん」の足の裏をなでられます。",
+    "en": "A nostalgic Shōwa-era neighbourhood where skewer bars crowd around Tsūtenkaku tower and you can rub the feet of Billiken, god of good luck."
+   },
+   "history": {
+    "zh-TW": "新世界於 1912 年開發，北半部仿照巴黎、南半部仿照紐約康尼島的遊樂園。第一代通天閣同年落成，結合艾菲爾鐵塔與凱旋門的造型；1943 年因火災受損，並為了戰時供應金屬而拆除。現在的第二代通天閣高約 103 公尺，於 1956 年由當地居民集資重建，2007 年登錄為國家有形文化財。",
+    "ja": "新世界は1912年に開発され、北半分はパリ、南半分はニューヨークのコニーアイランドの遊園地をモデルにしました。同年に完成した初代通天閣はエッフェル塔と凱旋門を組み合わせた姿でしたが、1943年に火災で損傷し、戦時の金属供出のため解体されました。現在の2代目は1956年に地元の人々の出資で再建された高さ約103メートルの塔で、2007年に国の登録有形文化財となりました。",
+    "en": "Shinsekai ('New World') was developed in 1912, its northern half modelled on Paris and its southern half on New York's Coney Island amusement park. The first Tsūtenkaku, combining the Eiffel Tower and the Arc de Triomphe, opened the same year but was damaged by fire and dismantled in 1943 for wartime metal. The current 103-m tower was rebuilt in 1956 with funds raised by local people and became a Registered Tangible Cultural Property in 2007."
+   },
+   "tips": {
+    "zh-TW": "吃串炸請遵守「醬汁不可沾兩次」；通天閣的夜間燈光會依隔天天氣預報變換顏色。",
+    "ja": "串カツの「ソースの二度づけ禁止」はお約束。通天閣のネオンは翌日の天気予報で色が変わります。",
+    "en": "Remember the skewer-bar rule: no double-dipping in the shared sauce. Tsūtenkaku's lights change colour with the next day's weather forecast."
+   },
+   "photos": [
+    {
+     "file": "New Tsutenkaku in 201409 003.JPG",
+     "author": "Mc681",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "The Flying Signature(づぼらや) - panoramio.jpg",
+     "author": "Fumihiko Ueno",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Tsutenkaku at night 2.jpg",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Tsutenkaku - panoramio (2).jpg",
+     "author": "DVMG",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "通天閣",
+    "en": "Tsūtenkaku",
+    "zh": "通天閣"
+   },
+   "buildings": "tennoji"
+  },
+  {
+   "id": "abeno-harukas",
+   "region": "minami",
+   "category": "landmark",
+   "coords": [
+    135.51427,
+    34.64595
+   ],
+   "elevation": 15.0,
+   "camera": {
+    "heading": 300,
+    "pitch": -18,
+    "range": 1600
+   },
+   "name": {
+    "zh-TW": "阿倍野 HARUKAS",
+    "ja": "あべのハルカス",
+    "en": "Abeno Harukas"
+   },
+   "summary": {
+    "zh-TW": "高 300 公尺的超高層大樓，頂樓展望台「HARUKAS 300」天氣好時可遠眺明石海峽大橋與京都。",
+    "ja": "高さ300メートルの超高層ビル。展望台「ハルカス300」からは晴れた日に明石海峡大橋や京都まで見渡せます。",
+    "en": "A 300-m skyscraper whose 'Harukas 300' observatory can see as far as the Akashi Strait Bridge and Kyoto on clear days."
+   },
+   "history": {
+    "zh-TW": "阿倍野 HARUKAS 於 2014 年全面開幕，高 300 公尺，開幕後的近十年間是日本最高的大樓。大樓內有百貨公司、美術館、飯店與辦公室；名稱來自古語「晴るかす」，意指讓人心情開朗。58～60 樓的展望台四面皆為落地玻璃，夜景尤其壯觀。",
+    "ja": "あべのハルカスは2014年に全面開業した高さ300メートルのビルで、開業から約10年間、日本一高いビルでした。百貨店、美術館、ホテル、オフィスが入り、名前は「晴らす」を意味する古語「晴るかす」に由来します。58〜60階の展望台は四方がガラス張りで、夜景は特に見事です。",
+    "en": "Fully opened in 2014 at 300 m, Abeno Harukas was Japan's tallest building for about a decade. It houses a department store, an art museum, a hotel and offices; the name comes from an old word meaning 'to brighten up'. The glass-walled observatory on floors 58–60 is especially stunning at night."
+   },
+   "tips": {
+    "zh-TW": "天氣晴朗的傍晚最適合登頂；另有付費的戶外「Edge the HARUKAS」高空步道體驗。",
+    "ja": "晴れた日の夕方がおすすめ。屋外を歩く「エッジ・ザ・ハルカス」の体験もあります（有料）。",
+    "en": "Clear evenings are best. A paid 'Edge the Harukas' experience lets you walk around the outside of the tower."
+   },
+   "photos": [
+    {
+     "file": "Abeno Harukas Osaka Japan01-r.jpg",
+     "author": "Oilstreet",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "大阪夜景 (The night view of Osaka from Abeno Harukas) 27 Sep, 2014 - panoramio.jpg",
+     "author": "Hiroaki Kaneko",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "ABENO HARUKAS Tower 30F View Osaka.jpg",
+     "author": "Lennartbj",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "MIO - panoramio (2).jpg",
+     "author": "DVMG",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "あべのハルカス",
+    "en": "Abeno Harukas",
+    "zh": "阿倍野Harukas"
+   },
+   "buildings": "tennoji"
+  },
+  {
+   "id": "shitennoji",
+   "region": "minami",
+   "category": "temple",
+   "coords": [
+    135.51645,
+    34.6539
+   ],
+   "elevation": 16.5,
+   "camera": {
+    "heading": 180,
+    "pitch": -30,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "四天王寺",
+    "ja": "四天王寺",
+    "en": "Shitennō-ji"
+   },
+   "summary": {
+    "zh-TW": "聖德太子於 593 年創建，被視為日本最早的官寺，中門、五重塔、金堂、講堂排成一直線。",
+    "ja": "593年に聖徳太子が創建した日本最古の官寺とされる寺。中門・五重塔・金堂・講堂が一直線に並びます。",
+    "en": "Founded by Prince Shōtoku in 593 and regarded as Japan's first state-built temple, its gate, pagoda, main hall and lecture hall stand in a single line."
+   },
+   "history": {
+    "zh-TW": "根據《日本書紀》，四天王寺由聖德太子在 593 年創建，是日本佛教最早的正式寺院之一。中門、五重塔、金堂、講堂南北一直線排列的配置被稱為「四天王寺式伽藍配置」，保留了飛鳥時代的樣式。寺院歷經多次戰火與災害，現在的伽藍是 1963 年依古制重建。西門的石鳥居建於 1294 年，為國家重要文化財。",
+    "ja": "『日本書紀』によると、四天王寺は593年に聖徳太子が建立した、日本仏教最初の本格的な寺院の一つです。中門・五重塔・金堂・講堂が南北一直線に並ぶ配置は「四天王寺式伽藍配置」と呼ばれ、飛鳥時代の様式を伝えています。たびたび戦火や災害に遭い、現在の伽藍は1963年に古式に則って再建されました。西門の石鳥居は1294年の建立で国の重要文化財です。",
+    "en": "According to the 'Nihon Shoki', Shitennō-ji was founded by Prince Shōtoku in 593, making it one of the first full-scale Buddhist temples in Japan. Its layout — gate, pagoda, main hall and lecture hall in a straight north–south line — is called the Shitennō-ji style and preserves the Asuka-period plan. Destroyed many times by war and disaster, the halls were faithfully rebuilt in 1963. The stone torii at the west gate, built in 1294, is an Important Cultural Property."
+   },
+   "tips": {
+    "zh-TW": "每月 21、22 日有熱鬧的「大師會」「太子會」市集；春分秋分時夕陽會正好從石鳥居中央落下。",
+    "ja": "毎月21・22日には縁日（大師会・太子会）が開かれます。春分・秋分には石鳥居の中央に夕日が沈みます。",
+    "en": "Lively temple markets are held on the 21st and 22nd of each month. At the equinoxes the sun sets right through the stone torii."
+   },
+   "photos": [
+    {
+     "file": "Shitennoji & Abeno Harukas.jpg",
+     "author": "名古屋太郎",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "1 Chome-11 Shitennōji, Tennōji-ku, Ōsaka-shi, Ōsaka-fu 543-0051, Japan - panoramio - jetsun (4).jpg",
+     "author": "jetsun",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Sunset at Shitennoji in Osaka - panoramio.jpg",
+     "author": "Matthias Meißner",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Terrapin Pond of Shitennoji Temple.JPG",
+     "author": "そらみみ",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "四天王寺",
+    "en": "Shitennō-ji",
+    "zh": "四天王寺"
+   },
+   "buildings": "tennoji"
+  },
+  {
+   "id": "sumiyoshi",
+   "region": "bay",
+   "category": "shrine",
+   "coords": [
+    135.49293,
+    34.61251
+   ],
+   "elevation": 5.6,
+   "camera": {
+    "heading": 80,
+    "pitch": -32,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "住吉大社",
+    "ja": "住吉大社",
+    "en": "Sumiyoshi Taisha"
+   },
+   "summary": {
+    "zh-TW": "全國約兩千三百座住吉神社的總本社，守護航海平安，朱紅的反橋（太鼓橋）倒映池面。",
+    "ja": "全国約2300社の住吉神社の総本社。航海安全の神を祀り、朱色の反橋（太鼓橋）が池に映ります。",
+    "en": "Head of some 2,300 Sumiyoshi shrines across Japan, guardian of seafarers, with a vermilion arched bridge mirrored in its pond."
+   },
+   "history": {
+    "zh-TW": "住吉大社相傳創建於 3 世紀，供奉守護航海的住吉三神與神功皇后。古代這裡面臨大海，遣唐使出發前都會來此祈求平安。四座本殿採用日本最古老的神社建築樣式之一「住吉造」，現存社殿建於 1810 年，全部被指定為國寶。陡峭的反橋相傳由豐臣秀吉的側室淀殿捐建。",
+    "ja": "住吉大社は3世紀の創建と伝わり、航海の神である住吉三神と神功皇后を祀ります。かつては目の前が海で、遣唐使も出発前に航海の安全を祈りました。4棟の本殿は神社建築最古の様式の一つ「住吉造」で、1810年の造営、いずれも国宝です。急勾配の反橋は豊臣秀吉の側室・淀殿の寄進と伝えられます。",
+    "en": "Sumiyoshi Taisha is said to date from the 3rd century and enshrines the three Sumiyoshi gods of the sea along with Empress Jingū. The sea once came right up to the shrine, and envoys to Tang China prayed here before setting sail. Its four main halls, built in 1810 in the 'Sumiyoshi-zukuri' style — one of the oldest forms of shrine architecture — are all National Treasures. The steep arched bridge is said to have been donated by Yodo-dono, Toyotomi Hideyoshi's consort."
+   },
+   "tips": {
+    "zh-TW": "新年參拜人潮是大阪之最；搭乘阪堺電車路面電車前往別有風情。",
+    "ja": "初詣の参拝者数は大阪一。チンチン電車（阪堺電車）で訪れるのも風情があります。",
+    "en": "It draws Osaka's biggest New Year crowds. Ride the old Hankai tram line for extra charm."
+   },
+   "photos": [
+    {
+     "file": "Sumiyoshi-taisha, keidai.jpg",
+     "author": "Saigen Jiro",
+     "license": "CC0"
+    },
+    {
+     "file": "住吉大社にて 住吉鳥居 2012.10.13 - panoramio.jpg",
+     "author": "Nankou Oronain (as36…",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "住吉大社にて 第三本宮 2012.10.13 - panoramio.jpg",
+     "author": "Nankou Oronain (as36…",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Backview of 3rd Hongu of Sumiyoshi Grand Shrine.jpg",
+     "author": "そらみみ",
+     "license": "CC BY-SA 4.0"
+    }
+   ],
+   "wiki": {
+    "ja": "住吉大社",
+    "en": "Sumiyoshi-taisha",
+    "zh": "住吉大社"
+   },
+   "buildings": "sumiyoshi"
+  },
+  {
+   "id": "kaiyukan",
+   "region": "bay",
+   "category": "aquarium",
+   "coords": [
+    135.42889,
+    34.65447
+   ],
+   "elevation": 0.3,
+   "camera": {
+    "heading": 250,
+    "pitch": -26,
+    "range": 1100
+   },
+   "name": {
+    "zh-TW": "海遊館與天保山",
+    "ja": "海遊館と天保山",
+    "en": "Kaiyukan Aquarium & Tempozan"
+   },
+   "summary": {
+    "zh-TW": "世界級的大型水族館，巨大的太平洋水槽中悠游著鯨鯊；旁邊是天保山大摩天輪。",
+    "ja": "世界最大級の水族館。巨大な太平洋水槽をジンベエザメが泳ぎ、隣には天保山大観覧車があります。",
+    "en": "One of the world's largest aquariums, where whale sharks glide through a giant Pacific Ocean tank, next to the Tempozan Ferris wheel."
+   },
+   "history": {
+    "zh-TW": "海遊館於 1990 年開館，以環太平洋火山帶與生命帶為主題，參觀者從頂樓沿著螺旋坡道往下，繞著深約 9 公尺的太平洋大水槽觀察不同水深的生物。旁邊的天保山是 1831 年疏浚安治川時堆積河砂而成的人造山，高僅約 4.5 公尺，曾以日本最低的山聞名。",
+    "ja": "海遊館は1990年に開館し、環太平洋の火山帯と生命帯をテーマにしています。最上階からスロープを下りながら、深さ約9メートルの太平洋水槽を囲むように、さまざまな水深の生き物を観察できます。隣の天保山は1831年に安治川を浚渫した土砂を積み上げた築山で、高さ約4.5メートル、日本一低い山の一つとして知られます。",
+    "en": "Kaiyukan opened in 1990 with the Pacific 'Ring of Fire' and 'Ring of Life' as its theme. Visitors spiral down from the top floor around the 9-m-deep Pacific Ocean tank, seeing creatures at different depths. Next door, Tempozan is an artificial hill piled up in 1831 from river dredging; only about 4.5 m high, it is known as one of Japan's lowest mountains."
+   },
+   "tips": {
+    "zh-TW": "平日早上人較少；天保山大摩天輪的夜景也很推薦。",
+    "ja": "平日の午前中が比較的空いています。天保山大観覧車からの夜景もおすすめ。",
+    "en": "Weekday mornings are quietest. The view from the Tempozan Ferris wheel at night is also worth it."
+   },
+   "photos": [
+    {
+     "file": "Osaka Kaiyukan01s3872.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "海遊館 - panoramio.jpg",
+     "author": "Tomokazu Kitjaima",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Jellyfish at Kaiyukan (29064679693).jpg",
+     "author": "Raita Futo from Tokyo, Japan",
+     "license": "CC BY 2.0"
+    },
+    {
+     "file": "Tenpozan - panoramio.jpg",
+     "author": "DVMG",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "海遊館",
+    "en": "Osaka Aquarium Kaiyukan",
+    "zh": "海遊館"
+   },
+   "buildings": "tempozan"
+  },
+  {
+   "id": "mozu-kofun",
+   "region": "bay",
+   "category": "tomb",
+   "coords": [
+    135.4873,
+    34.56392
+   ],
+   "elevation": 31.1,
+   "camera": {
+    "heading": 20,
+    "pitch": -40,
+    "range": 2400
+   },
+   "name": {
+    "zh-TW": "仁德天皇陵古墳（百舌鳥古墳群）",
+    "ja": "仁徳天皇陵古墳（百舌鳥古墳群）",
+    "en": "Emperor Nintoku's Tomb (Mozu Kofun Group)"
+   },
+   "summary": {
+    "zh-TW": "墳丘長約 486 公尺的日本最大前方後圓墳，從空中看才能看出鑰匙孔般的形狀，屬世界遺產。",
+    "ja": "墳丘長約486メートル、日本最大の前方後円墳。鍵穴のような形は空からでないと分かりません。世界遺産です。",
+    "en": "Japan's largest keyhole-shaped burial mound, about 486 m long — its shape is only clear from the air. A World Heritage Site."
+   },
+   "history": {
+    "zh-TW": "大仙陵古墳建於 5 世紀，由宮內廳以仁德天皇陵的名義管理，與埃及金字塔、秦始皇陵並稱世界三大墳墓。周圍環繞三重護城河，堺市一帶分布著許多大小古墳。2019 年「百舌鳥・古市古墳群」登錄為聯合國教科文組織世界遺產。堺在中世紀是繁榮的國際貿易港，也是茶聖千利休的故鄉。",
+    "ja": "大仙陵古墳は5世紀に築かれ、宮内庁が仁徳天皇陵として管理しています。エジプトのクフ王のピラミッド、秦の始皇帝陵と並ぶ世界三大墳墓の一つとされます。三重の濠に囲まれ、周辺には大小の古墳が点在します。2019年に「百舌鳥・古市古墳群」としてユネスコ世界遺産に登録されました。堺は中世に国際貿易港として栄え、茶人・千利休の故郷でもあります。",
+    "en": "Built in the 5th century, the mound is managed by the Imperial Household Agency as the tomb of Emperor Nintoku, and is often counted with the Great Pyramid and the tomb of China's first emperor among the world's three largest tombs. It is ringed by three moats, with many smaller mounds nearby. The Mozu-Furuichi Kofun Group became a UNESCO World Heritage Site in 2019. Sakai was a thriving international port in medieval times and the hometown of the tea master Sen no Rikyū."
+   },
+   "tips": {
+    "zh-TW": "古墳禁止進入，可沿外圍約 2.8 公里的步道散步；堺市役所 21 樓展望廳可免費眺望。",
+    "ja": "古墳内には入れませんが、周囲約2.8キロの遊歩道を散策できます。堺市役所21階の展望ロビーから無料で眺められます。",
+    "en": "You can't enter the mound, but a 2.8-km path circles it. The free 21st-floor observation lobby at Sakai City Hall gives a view."
+   },
+   "photos": [
+    {
+     "file": "NintokuTomb.jpg",
+     "author": "Ministry of Land, Infrastructure and Transport Government of Japan &amp; moja re",
+     "license": "Attribution"
+    },
+    {
+     "file": "Daisenryo Kofun from Sakai City Hall.jpg",
+     "author": "Sakai Yayoi",
+     "license": "CC0"
+    },
+    {
+     "file": "Front of Daisen-tumb.jpg",
+     "author": "Tosihisa",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Nintoku's tomb-仁徳天皇陵 - panoramio - kisaragi (1).jpg",
+     "author": "kisaragi",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "大仙陵古墳",
+    "en": "Daisen Kofun",
+    "zh": "大仙陵古墳"
+   },
+   "buildings": "sakai"
+  },
+  {
+   "id": "minoh",
+   "region": "outer",
+   "category": "nature",
+   "coords": [
+    135.47194,
+    34.85389
+   ],
+   "elevation": 221.2,
+   "camera": {
+    "heading": 30,
+    "pitch": -22,
+    "range": 700
+   },
+   "name": {
+    "zh-TW": "箕面瀑布",
+    "ja": "箕面大滝",
+    "en": "Minoh Falls"
+   },
+   "summary": {
+    "zh-TW": "從箕面站沿溪谷步行約 40 分鐘即可抵達的落差 33 公尺瀑布，秋季楓紅尤其美麗。",
+    "ja": "箕面駅から渓谷沿いを約40分歩くと現れる落差33メートルの滝。秋の紅葉は特に見事です。",
+    "en": "A 33-m waterfall reached by a 40-minute valley walk from Minoh Station — especially beautiful in autumn."
+   },
+   "history": {
+    "zh-TW": "箕面瀑布位於明治之森箕面國定公園內，入選「日本瀑布百選」。據說瀑布的形狀像農具「箕」，箕面的地名由此而來。這一帶自古就是修驗道的修行地，步道沿途有寺院與昆蟲館。箕面的名產是油炸楓葉「もみじの天ぷら」。",
+    "ja": "箕面大滝は明治の森箕面国定公園にあり、「日本の滝百選」に選ばれています。滝の形が農具の「箕」に似ていることが箕面の地名の由来とされます。古くから修験道の修行の地で、遊歩道沿いには寺院や昆虫館があります。名物は「もみじの天ぷら」です。",
+    "en": "Minoh Falls lies in Meiji-no-Mori Minoh Quasi-National Park and is one of Japan's 100 Best Waterfalls. Its shape is said to resemble a 'mi' winnowing basket, giving the town its name. The valley has long been a place of mountain asceticism, and temples and an insect museum line the path. The local speciality is deep-fried maple leaves."
+   },
+   "tips": {
+    "zh-TW": "步道上常有野生猴子，請勿餵食或露出食物；11 月中下旬是賞楓高峰。",
+    "ja": "遊歩道には野生のサルがいます。餌やりは禁止、食べ物は見せないように。紅葉の見頃は11月中旬〜下旬です。",
+    "en": "Wild monkeys roam the path — don't feed them or show food. Autumn colours peak in mid-to-late November."
+   },
+   "photos": [
+    {
+     "file": "Minoh Falls Minoh Osaka pref Japan01s5.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Minoh Falls Minoh Osaka pref Japan07s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Waterfall in Mino Quasi-National Park during early autumn.jpg",
+     "author": "Laitr Keiows",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "箕面の滝 - panoramio.jpg",
+     "author": "masamazst",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "箕面滝"
+   }
+  },
+  {
+   "id": "katsuoji",
+   "region": "outer",
+   "category": "temple",
+   "coords": [
+    135.49106,
+    34.86585
+   ],
+   "elevation": 391.4,
+   "camera": {
+    "heading": 200,
+    "pitch": -30,
+    "range": 600
+   },
+   "name": {
+    "zh-TW": "勝尾寺（達摩寺）",
+    "ja": "勝尾寺（だるま寺）",
+    "en": "Katsuō-ji (Daruma Temple)"
+   },
+   "summary": {
+    "zh-TW": "以「勝運之寺」聞名的山寺，境內各處擺滿祈願成功的紅色達摩不倒翁。",
+    "ja": "「勝運の寺」として知られる山寺。境内のあちこちに願いを込めた赤いだるまが並びます。",
+    "en": "A mountain temple famed for bringing victory, with red daruma dolls placed everywhere by people praying for success."
+   },
+   "history": {
+    "zh-TW": "勝尾寺相傳創建於奈良時代的 8 世紀，平安時代起許多天皇與武將來此祈求勝利，因而被稱為「勝運之寺」。祈願時購買達摩，願望實現後在另一隻眼睛點上眼睛並奉納回寺院，所以境內處處都是達摩。勝尾寺也是西國三十三所觀音靈場的第 23 番札所。",
+    "ja": "勝尾寺は奈良時代の8世紀に開かれたと伝わり、平安時代以降、多くの天皇や武将が勝利を祈願したことから「勝運の寺」と呼ばれます。願いを込めてだるまを求め、願いがかなうともう片方の目を入れて奉納するため、境内はだるまであふれています。西国三十三所観音霊場の第23番札所でもあります。",
+    "en": "Katsuō-ji is said to date from the 8th century. From the Heian period onward, emperors and warlords prayed here for victory, earning it the name 'temple of winning luck'. Visitors buy a daruma when they make a wish and return it with both eyes painted in once the wish comes true, so the grounds overflow with them. It is also stop 23 on the Saigoku 33 Kannon pilgrimage."
+   },
+   "tips": {
+    "zh-TW": "秋季紅葉與山門的倒影很美；從箕面站可搭巴士前往。",
+    "ja": "秋の紅葉と山門の景色が美しいです。箕面駅からバスでアクセスできます。",
+    "en": "Autumn leaves around the gate are lovely. Buses run from Minoh Station."
+   },
+   "photos": [
+    {
+     "file": "Katsuo-ji2336.jpg",
+     "author": "Jnn",
+     "license": "CC BY 2.1 jp"
+    },
+    {
+     "file": "Katsuo-ji2330.jpg",
+     "author": "Jnn",
+     "license": "CC BY 2.1 jp"
+    },
+    {
+     "file": "Katsuo-ji2283.jpg",
+     "author": "Jnn",
+     "license": "CC BY 2.1 jp"
+    },
+    {
+     "file": "Katsuo-jiF7441.jpg",
+     "author": "Jnn",
+     "license": "CC BY 2.1 jp"
+    }
+   ],
+   "wiki": {
+    "ja": "勝尾寺",
+    "en": "Katsuō-ji",
+    "zh": "勝尾寺"
+   },
+   "buildings": "katsuoji"
+  },
+  {
+   "id": "expo-park",
+   "region": "outer",
+   "category": "park",
+   "coords": [
+    135.532,
+    34.8095
+   ],
+   "elevation": 47.0,
+   "camera": {
+    "heading": 0,
+    "pitch": -32,
+    "range": 1700
+   },
+   "name": {
+    "zh-TW": "萬博紀念公園",
+    "ja": "万博記念公園",
+    "en": "Expo '70 Commemorative Park"
+   },
+   "summary": {
+    "zh-TW": "1970 年日本萬國博覽會的舊址，廣大的綠地中保留了岡本太郎的「太陽之塔」與日本庭園。",
+    "ja": "1970年の日本万国博覧会の跡地。広大な緑の中に岡本太郎の「太陽の塔」や日本庭園が残ります。",
+    "en": "Site of the 1970 World Expo, where Okamoto Tarō's 'Tower of the Sun' and a Japanese garden remain amid vast greenery."
+   },
+   "history": {
+    "zh-TW": "1970 年的日本萬國博覽會是亞洲首次舉辦的世界博覽會，半年間吸引約六千四百萬人次參觀，象徵日本高度經濟成長期的巔峰。閉幕後會場整備為約 260 公頃的公園，保留了藝術家岡本太郎設計、高約 70 公尺的「太陽之塔」，並設有國立民族學博物館與日本庭園。",
+    "ja": "1970年の日本万国博覧会はアジア初の万博で、半年間に約6400万人が訪れ、高度経済成長期の日本を象徴する出来事となりました。閉幕後、会場は約260ヘクタールの公園として整備され、芸術家・岡本太郎による高さ約70メートルの「太陽の塔」が残されています。国立民族学博物館や日本庭園もあります。",
+    "en": "The 1970 Japan World Exposition was the first world's fair held in Asia, drawing about 64 million visitors in six months and marking the peak of Japan's post-war boom. Afterwards the site became a 260-hectare park, keeping the 70-m 'Tower of the Sun' by the artist Okamoto Tarō, along with the National Museum of Ethnology and a Japanese garden."
+   },
+   "tips": {
+    "zh-TW": "太陽之塔內部可預約參觀；春季櫻花與秋季波斯菊都很壯觀。",
+    "ja": "太陽の塔の内部は予約制で見学できます。春の桜、秋のコスモスも見事です。",
+    "en": "Tours inside the Tower of the Sun need a reservation. Spring cherries and autumn cosmos are spectacular."
+   },
+   "photos": [
+    {
+     "file": "131116 Expo Commemoration Park Suita Osaka pref Japan08s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "131116 Expo Commemoration Park Suita Osaka pref Japan12s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "131116 Expo Commemoration Park Suita Osaka pref Japan04s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "131116 Expo Commemoration Park Suita Osaka pref Japan01s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "万博記念公園",
+    "en": "Expo Commemoration Park",
+    "zh": "萬博紀念公園"
+   }
+  },
+  {
+   "id": "kishiwada",
+   "region": "outer",
+   "category": "palace",
+   "coords": [
+    135.37078,
+    34.45882
+   ],
+   "elevation": 7.5,
+   "camera": {
+    "heading": 150,
+    "pitch": -30,
+    "range": 650
+   },
+   "name": {
+    "zh-TW": "岸和田城與地車祭",
+    "ja": "岸和田城とだんじり祭",
+    "en": "Kishiwada Castle & the Danjiri Festival"
+   },
+   "summary": {
+    "zh-TW": "又名「千龜利城」的城下町，以每年 9 月重達數噸的地車高速轉彎的「地車祭」聞名全國。",
+    "ja": "「千亀利城」とも呼ばれる城の城下町。毎年9月、重さ数トンのだんじりが勢いよく角を曲がる「だんじり祭」で全国に知られます。",
+    "en": "Also called 'Chikiri Castle', this castle town is famous nationwide for its September festival of multi-ton wooden floats hurtling round corners."
+   },
+   "history": {
+    "zh-TW": "岸和田城自江戶時代起由岡部氏治理，五層天守於 1827 年遭雷擊燒毀，現在的三層天守於 1954 年重建。本丸的「八陣之庭」由庭園設計師重森三玲於 1953 年設計，可從天守俯瞰。岸和田地車祭相傳始於 1703 年岸和田藩主祈求五穀豐收的祭典，地車在街角全速轉向的「遣迴」場面驚心動魄。",
+    "ja": "岸和田城は江戸時代を通じて岡部氏が治めました。五層の天守は1827年に落雷で焼失し、現在の三層の天守は1954年に再建されたものです。本丸の「八陣の庭」は作庭家・重森三玲が1953年に手がけ、天守から見下ろせます。岸和田だんじり祭は1703年に藩主が五穀豊穣を祈ったのが始まりと伝わり、角を全速で曲がる「やりまわし」は迫力満点です。",
+    "en": "Kishiwada was ruled by the Okabe clan throughout the Edo period. Its five-tier keep burned after a lightning strike in 1827; the current three-tier keep was rebuilt in 1954. The 'Hachijin Garden' in the main bailey, designed by Shigemori Mirei in 1953, is best seen from above. The danjiri festival is said to have begun in 1703 when the lord prayed for good harvests; the 'yarimawashi', where floats take corners at full speed, is breathtaking."
+   },
+   "tips": {
+    "zh-TW": "地車祭在 9 月中旬舉行，人潮非常多；平時可到「地車會館」了解祭典歷史。",
+    "ja": "だんじり祭は9月中旬で大混雑します。普段は「だんじり会館」で祭りの歴史を学べます。",
+    "en": "The festival is held in mid-September and gets very crowded. The Danjiri Museum explains its history year-round."
+   },
+   "photos": [
+    {
+     "file": "Kishiwada Castle Kishiwada Osaka pref Japan04s3.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Kishiwada Castle Kishiwada Osaka pref Japan13n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Kishiwada Castle Kishiwada Osaka pref Japan21n.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    },
+    {
+     "file": "Kishiwada Castle Kishiwada Osaka pref Japan02s5.jpg",
+     "author": "663highland",
+     "license": "CC BY 2.5"
+    }
+   ],
+   "wiki": {
+    "ja": "岸和田城",
+    "en": "Kishiwada Castle",
+    "zh": "岸和田城"
+   },
+   "buildings": "kishiwada"
+  },
+  {
+   "id": "kongo-san",
+   "region": "outer",
+   "category": "mountain",
+   "coords": [
+    135.67167,
+    34.42028
+   ],
+   "elevation": 1081.3,
+   "camera": {
+    "heading": 280,
+    "pitch": -18,
+    "range": 3500
+   },
+   "name": {
+    "zh-TW": "金剛山",
+    "ja": "金剛山",
+    "en": "Mt. Kongō"
+   },
+   "summary": {
+    "zh-TW": "海拔 1125 公尺、橫跨大阪府與奈良縣的名山，大阪府的最高點就在山上，冬季可賞樹冰。",
+    "ja": "大阪府と奈良県にまたがる標高1125メートルの名山。大阪府の最高地点があり、冬は樹氷が見られます。",
+    "en": "A 1,125-m peak straddling Osaka and Nara, home to Osaka Prefecture's highest point and winter rime ice."
+   },
+   "history": {
+    "zh-TW": "金剛山自古是修驗道的聖地，相傳修驗道的開山祖師役小角曾在此修行，山頂附近有葛木神社與轉法輪寺。南北朝時代，楠木正成在山腰築千早城，以少數兵力抵擋鎌倉幕府大軍，留下「千早城之戰」的傳說。現在則是大阪人最熟悉的登山路線之一，有不少人登頂超過數千次。",
+    "ja": "金剛山は古くから修験道の霊山で、開祖・役小角が修行したと伝わり、山頂付近には葛木神社と転法輪寺があります。南北朝時代には楠木正成が中腹に千早城を築き、少ない兵で鎌倉幕府の大軍を退けたと伝えられます。今では大阪の人に最も親しまれた登山コースの一つで、数千回も登頂した人がいるほどです。",
+    "en": "Mt. Kongō has been a sacred peak of mountain asceticism since ancient times — En no Gyōja, founder of Shugendō, is said to have trained here — and Katsuragi Shrine and Tenbōrin-ji stand near the summit. In the 14th century Kusunoki Masashige built Chihaya Castle on its slopes and famously held off a huge shogunate army with a small force. Today it is one of Osaka's most beloved hikes; some regulars have climbed it thousands of times."
+   },
+   "tips": {
+    "zh-TW": "冬季（1～2 月）可見樹冰，需穿防滑鞋具；山頂比市區低約 10 度。",
+    "ja": "冬（1〜2月）は樹氷が見られますが、軽アイゼンなどの滑り止めが必要。山頂は市内より約10℃低いです。",
+    "en": "Rime ice forms in January–February; bring traction devices. The summit is about 10 °C colder than the city."
+   },
+   "photos": [
+    {
+     "file": "Mount Kongo(Kongosanchi)7.jpg",
+     "author": "KENPEI",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Chihaya, Chihayaakasaka, Minamikawachi District, Osaka Prefecture 585-0051, Japan - panoramio - yokoyokoi (4).jpg",
+     "author": "yokoyokoi",
+     "license": "CC BY 3.0"
+    },
+    {
+     "file": "Chihaya, Chihayaakasaka, Minamikawachi District, Osaka Prefecture 585-0051, Japan - panoramio - yokoyokoi (6).jpg",
+     "author": "yokoyokoi",
+     "license": "CC BY 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "金剛山 (金剛山地)",
+    "en": "Mount Kongō",
+    "zh": "金剛山 (金剛山地)"
+   }
+  },
+  {
+   "id": "kix",
+   "region": "outer",
+   "category": "airport",
+   "coords": [
+    135.244,
+    34.4347
+   ],
+   "elevation": 0.8,
+   "camera": {
+    "heading": 90,
+    "pitch": -25,
+    "range": 5500
+   },
+   "name": {
+    "zh-TW": "關西國際機場",
+    "ja": "関西国際空港",
+    "en": "Kansai International Airport"
+   },
+   "summary": {
+    "zh-TW": "建在大阪灣海上人工島的 24 小時機場，以長約 3.75 公里的聯絡橋與陸地相連。",
+    "ja": "大阪湾の人工島に建設された24時間運用の空港。全長約3.75キロの連絡橋で陸地とつながっています。",
+    "en": "A 24-hour airport on an artificial island in Osaka Bay, linked to the mainland by a 3.75-km bridge."
+   },
+   "history": {
+    "zh-TW": "為了避免噪音問題，關西國際機場建在離岸約 5 公里的海上人工島，1994 年開港，成為日本第一座 24 小時運作的國際機場。第一航廈由建築師倫佐・皮亞諾設計，全長約 1.7 公里、波浪般的屋頂令人印象深刻。2007 年第二座人工島的跑道啟用；機場也持續進行地盤沉降與防災對策。",
+    "ja": "騒音問題を避けるため、関西国際空港は沖合約5キロの人工島に建設され、1994年に開港した日本初の24時間運用の国際空港です。建築家レンゾ・ピアノ設計の第1ターミナルは全長約1.7キロ、波打つような屋根が印象的です。2007年には第2滑走路が2期島に完成しました。地盤沈下や防災への対策も続けられています。",
+    "en": "To avoid noise problems, the airport was built on an artificial island about 5 km offshore and opened in 1994 as Japan's first 24-hour international airport. Terminal 1, designed by Renzo Piano, is about 1.7 km long with a striking wave-like roof. A second runway on a second island opened in 2007, and work to counter ground subsidence and natural disasters continues."
+   },
+   "tips": {
+    "zh-TW": "對岸的臨空公園與「りんくうタウン」是欣賞飛機起降與夕陽的好地方。",
+    "ja": "対岸のりんくう公園は飛行機の離着陸や夕日を眺める好スポットです。",
+    "en": "Rinku Park on the opposite shore is a great spot for plane-spotting and sunsets."
+   },
+   "photos": [
+    {
+     "file": "関西国際空港全体写真20220811.jpg",
+     "author": "Ankou1192",
+     "license": "CC BY-SA 4.0"
+    },
+    {
+     "file": "Kansai International Airport (6977313175).jpg",
+     "author": "redlegsfan21 from Vandalia, OH, United States",
+     "license": "CC BY-SA 2.0"
+    },
+    {
+     "file": "Sunset@ KIX - panoramio.jpg",
+     "author": "::::=UT=::::",
+     "license": "CC BY-SA 3.0"
+    },
+    {
+     "file": "Kansai International Airport Control Tower.JPG",
+     "author": "Own work",
+     "license": "CC BY-SA 3.0"
+    }
+   ],
+   "wiki": {
+    "ja": "関西国際空港",
+    "en": "Kansai International Airport",
+    "zh": "關西國際機場"
+   },
+   "buildings": "kix"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "routes": [
+  {
+   "id": "kita",
+   "color": "#2f9e8f",
+   "cruiseAltitude": 550,
+   "stops": ["osaka-castle", "tenmangu", "nakanoshima", "umeda-sky"],
+   "name": {"zh-TW": "大阪城與水都北區", "ja": "大阪城と水都・キタ", "en": "Osaka Castle & the Water City"},
+   "description": {"zh-TW": "從大阪城天守出發，經天神祭的大阪天滿宮、河川環繞的中之島，最後登上梅田藍天大廈的空中庭園。", "ja": "大阪城天守閣から、天神祭の大阪天満宮、川に囲まれた中之島を経て、梅田スカイビルの空中庭園へ。", "en": "From Osaka Castle's keep past Tenmangū shrine and river-ringed Nakanoshima to the Umeda Sky Building's Floating Garden."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "minami",
+   "color": "#ff7eb6",
+   "cruiseAltitude": 550,
+   "stops": ["dotonbori", "kuromon", "shinsekai", "shitennoji", "abeno-harukas"],
+   "name": {"zh-TW": "南區美食與下町", "ja": "ミナミの食と下町めぐり", "en": "Minami: Food & Old Neighbourhoods"},
+   "description": {"zh-TW": "道頓堀的霓虹、黑門市場的海鮮、新世界的串炸與通天閣，再到日本最古老的官寺四天王寺，最後登上阿倍野 HARUKAS。", "ja": "道頓堀のネオン、黒門市場の海鮮、新世界の串カツと通天閣、日本最古の官寺・四天王寺を巡り、あべのハルカスへ。", "en": "Dōtonbori's neon, Kuromon's seafood, Shinsekai's skewers and Tsūtenkaku, ancient Shitennō-ji, then up Abeno Harukas."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "bay",
+   "color": "#48dbfb",
+   "cruiseAltitude": 700,
+   "stops": ["kaiyukan", "sumiyoshi", "mozu-kofun"],
+   "name": {"zh-TW": "灣岸與古代大阪", "ja": "ベイエリアと古代の大阪", "en": "The Bay & Ancient Osaka"},
+   "description": {"zh-TW": "從海遊館的鯨鯊出發，參拜守護航海的住吉大社，再到堺市的世界遺產仁德天皇陵古墳。", "ja": "海遊館のジンベエザメから、航海の守り神・住吉大社へ。最後は堺の世界遺産・仁徳天皇陵古墳。", "en": "From Kaiyukan's whale sharks to Sumiyoshi Taisha, guardian of seafarers, and the World Heritage Daisen Kofun in Sakai."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "hokusetsu",
+   "color": "#1dd1a1",
+   "cruiseAltitude": 900,
+   "stops": ["expo-park", "katsuoji", "minoh"],
+   "name": {"zh-TW": "北攝自然與萬博", "ja": "北摂の自然と万博", "en": "Northern Hills & Expo Park"},
+   "description": {"zh-TW": "1970 年萬國博覽會的舊址公園，接著到達摩滿山的勝尾寺，最後沿溪谷步道走到箕面瀑布。", "ja": "1970年万博の跡地公園から、だるまが並ぶ勝尾寺へ。最後は渓谷を歩いて箕面大滝へ。", "en": "The 1970 World Expo park, Katsuō-ji and its thousands of daruma, then a valley walk to Minoh Falls."},
+   "duration": {"zh-TW": "建議 1 天", "ja": "目安 1日", "en": "1 day"}
+  },
+  {
+   "id": "senshu",
+   "color": "#feca57",
+   "cruiseAltitude": 1500,
+   "stops": ["mozu-kofun", "kongo-san", "kishiwada", "kix"],
+   "name": {"zh-TW": "泉州山海之旅", "ja": "泉州・山と海の旅", "en": "Southern Osaka: Mountains & Sea"},
+   "description": {"zh-TW": "從巨大古墳飛上大阪最高的金剛山，再到地車祭的岸和田城，最後降落在海上的關西國際機場。", "ja": "巨大古墳から大阪の最高峰・金剛山へ。だんじりの岸和田城を経て、海上の関西国際空港へ。", "en": "From the great burial mound up to Mt. Kongō, past danjiri-famous Kishiwada Castle, to Kansai Airport on its island in the sea."},
+   "duration": {"zh-TW": "建議 1～2 天", "ja": "目安 1〜2日", "en": "1–2 days"}
+  },
+  {
+   "id": "grand",
+   "color": "#ff9f43",
+   "cruiseAltitude": 1100,
+   "stops": ["minoh", "expo-park", "umeda-sky", "osaka-castle", "dotonbori", "abeno-harukas", "mozu-kofun", "kix"],
+   "name": {"zh-TW": "大阪府縱貫大旅行", "ja": "大阪府縦断グランドツアー", "en": "Grand Tour Across Osaka"},
+   "description": {"zh-TW": "從北部的箕面山地一路南下，串起梅田、大阪城、難波與阿倍野，經過堺的古墳，最後抵達大阪灣上的關西國際機場。", "ja": "北の箕面の山から南へ。梅田、大阪城、なんば、阿倍野、堺の古墳を経て、大阪湾の関西国際空港まで。", "en": "South from the Minoh hills through Umeda, Osaka Castle, Namba and Abeno, past Sakai's burial mounds to Kansai Airport in Osaka Bay."},
+   "duration": {"zh-TW": "建議 3～4 天", "ja": "目安 3〜4日", "en": "3–4 days"}
+  }
+ ]
+}

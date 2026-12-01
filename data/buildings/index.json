@@ -1,0 +1,112 @@
+[
+ {
+  "id": "umeda",
+  "bbox": [
+   135.485,
+   34.698,
+   135.502,
+   34.709
+  ],
+  "file": "data/buildings/umeda.json"
+ },
+ {
+  "id": "nakanoshima",
+  "bbox": [
+   135.492,
+   34.688,
+   135.515,
+   34.6985
+  ],
+  "file": "data/buildings/nakanoshima.json"
+ },
+ {
+  "id": "osakajo",
+  "bbox": [
+   135.519,
+   34.68,
+   135.532,
+   34.692
+  ],
+  "file": "data/buildings/osakajo.json"
+ },
+ {
+  "id": "namba",
+  "bbox": [
+   135.495,
+   34.662,
+   135.511,
+   34.671
+  ],
+  "file": "data/buildings/namba.json"
+ },
+ {
+  "id": "tennoji",
+  "bbox": [
+   135.5,
+   34.64,
+   135.52,
+   34.656
+  ],
+  "file": "data/buildings/tennoji.json"
+ },
+ {
+  "id": "sumiyoshi",
+  "bbox": [
+   135.488,
+   34.608,
+   135.499,
+   34.616
+  ],
+  "file": "data/buildings/sumiyoshi.json"
+ },
+ {
+  "id": "tempozan",
+  "bbox": [
+   135.425,
+   34.65,
+   135.435,
+   34.659
+  ],
+  "file": "data/buildings/tempozan.json"
+ },
+ {
+  "id": "sakai",
+  "bbox": [
+   135.48,
+   34.56,
+   135.493,
+   34.571
+  ],
+  "file": "data/buildings/sakai.json"
+ },
+ {
+  "id": "kishiwada",
+  "bbox": [
+   135.365,
+   34.455,
+   135.375,
+   34.463
+  ],
+  "file": "data/buildings/kishiwada.json"
+ },
+ {
+  "id": "katsuoji",
+  "bbox": [
+   135.488,
+   34.86,
+   135.495,
+   34.869
+  ],
+  "file": "data/buildings/katsuoji.json"
+ },
+ {
+  "id": "kix",
+  "bbox": [
+   135.23,
+   34.428,
+   135.252,
+   34.44
+  ],
+  "file": "data/buildings/kix.json"
+ }
+]
