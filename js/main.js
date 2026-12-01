@@ -22,7 +22,7 @@ import { createTour } from './tour.js';
 import { createSidebar, fillDetail, setTimeLabel, attachSwipe } from './ui.js';
 import { renderHero, loadNearby, resetNearby, initLightbox, mapillaryLink, showMapillary } from './gallery.js';
 import { openPanorama, closePanorama } from './panorama.js';
-import { speak, stop as stopSpeech, isSpeaking } from './speech.js';
+import { speak, stop as stopSpeech, isSpeaking, voicesFor, getPreferredVoice, setPreferredVoice } from './speech.js';
 
 /** 顯示致命錯誤（例如 CDN 無法連線、不支援 WebGL） */
 function fatal(message) {
@@ -266,7 +266,24 @@ async function boot() {
     sidebar.collapse(false);
     $('#sidebar').classList.toggle('open');
   });
-  $('#btnAbout').addEventListener('click', () => $('#aboutDlg').classList.remove('hidden'));
+  $('#btnAbout').addEventListener('click', () => { fillVoices(); $('#aboutDlg').classList.remove('hidden'); });
+
+  // 語音導覽聲音選單：依目前語言列出可用聲音（繁中只列華語、不含粵語），選擇會記在瀏覽器
+  function fillVoices() {
+    const lang = speechLang();
+    const list = voicesFor(lang);
+    const sel = $('#voiceSelect');
+    const chosen = getPreferredVoice(lang);
+    sel.replaceChildren(
+      el('option', { value: '', text: list.length ? t('voiceAuto') : t('voiceNone') }),
+      ...list.map((v) => el('option', { value: v.name, text: `${v.name}（${v.lang}）` })),
+    );
+    sel.value = list.some((v) => v.name === chosen) ? chosen : '';
+  }
+  $('#voiceSelect').addEventListener('change', (e) => setPreferredVoice(speechLang(), e.target.value));
+  $('#voiceTest').addEventListener('click', () => speak(t('voiceSample'), speechLang()));
+  bus.on('voices', () => { if (!$('#aboutDlg').classList.contains('hidden')) fillVoices(); });
+  bus.on('lang', fillVoices);
   $$('[data-close]').forEach((b) => b.addEventListener('click', () => b.closest('.modal').classList.add('hidden')));
 
   // 模式互斥：開始飛行或路線時，結束其他模式

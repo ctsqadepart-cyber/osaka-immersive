@@ -186,6 +186,14 @@
       <h3 data-i18n="about">關於</h3>
       <p data-i18n="aboutText"></p>
       <p><a href="CREDITS.md" target="_blank" rel="noopener" data-i18n="credits">資料來源與授權</a></p>
+      <!-- 語音導覽使用的聲音（依目前語言列出；繁體中文只列華語聲音，不含粵語） -->
+      <div class="voice-row">
+        <label for="voiceSelect" data-i18n="voice">語音導覽聲音</label>
+        <div class="voice-ctrl">
+          <select id="voiceSelect"></select>
+          <button id="voiceTest" class="pill" data-i18n="voiceTest">試聽</button>
+        </div>
+      </div>
       <button class="pill primary" data-close data-i18n="close">關閉</button>
     </div>
   </div>
